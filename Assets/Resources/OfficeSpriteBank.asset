@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4cc4d153003fb34eadf849969c8dace, type: 3}
+  m_Name: OfficeSpriteBank
+  phoneDialogPanel: {fileID: 1175930838, guid: 894ac279892278e49bcb217a82476419, type: 3}
+  phoneHandset: {fileID: -4214434685875408580, guid: 613cb5a882f388740a8e76ac4cf64925, type: 3}
+  phoneEarIcon: {fileID: -6895716492971166485, guid: 2714c0cbdb0d9ef4f936295d0d431e6d, type: 3}
+  phoneRecordButton: {fileID: 2065021173, guid: 894ac279892278e49bcb217a82476419, type: 3}
+  phoneRecordGlow: {fileID: 2065021173, guid: 894ac279892278e49bcb217a82476419, type: 3}
+  heroineFace: {fileID: 7106900579712344157, guid: 5d473da886d64cb4cada9d2033a030c6, type: 3}
+  windowFrame: {fileID: 8038549287730599701, guid: dea6a8df63b08744baea786af261023e, type: 3}
+  windowGlass: {fileID: -1192228330, guid: 894ac279892278e49bcb217a82476419, type: 3}
+  busSprite: {fileID: 1223958431475000254, guid: 2db2e02372cffec419cdb261e8150d4d, type: 3}
+  buildingSprite: {fileID: 0}

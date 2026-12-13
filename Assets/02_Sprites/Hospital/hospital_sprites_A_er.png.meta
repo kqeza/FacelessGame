@@ -1,0 +1,706 @@
+fileFormatVersion: 2
+guid: 829fbd7a0ac91d34c91a821e263d6f0c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4967589082558551565
+    second: hospital_sprites_A_er_0
+  - first:
+      213: -418097139314964968
+    second: hospital_sprites_A_er_1
+  - first:
+      213: 4246006622567389537
+    second: hospital_sprites_A_er_2
+  - first:
+      213: -5883367609368787685
+    second: hospital_sprites_A_er_3
+  - first:
+      213: 8552506268697891790
+    second: hospital_sprites_A_er_4
+  - first:
+      213: 9056040607031461448
+    second: hospital_sprites_A_er_5
+  - first:
+      213: 361330751897552221
+    second: hospital_sprites_A_er_6
+  - first:
+      213: 5669645669438287140
+    second: hospital_sprites_A_er_7
+  - first:
+      213: -4983807601635136375
+    second: hospital_sprites_A_er_8
+  - first:
+      213: 4028578007184232060
+    second: hospital_sprites_A_er_9
+  - first:
+      213: -1342105578162717605
+    second: hospital_sprites_A_er_10
+  - first:
+      213: 7451768971211789671
+    second: hospital_sprites_A_er_11
+  - first:
+      213: 3758903610260349284
+    second: hospital_sprites_A_er_12
+  - first:
+      213: -4348875301824674641
+    second: hospital_sprites_A_er_13
+  - first:
+      213: -6669554070740858652
+    second: hospital_sprites_A_er_14
+  - first:
+      213: 4538335375325110497
+    second: hospital_sprites_A_er_15
+  - first:
+      213: 353908234239272080
+    second: hospital_sprites_A_er_16
+  - first:
+      213: 7959272164763768617
+    second: hospital_sprites_A_er_17
+  - first:
+      213: 5593041744639887971
+    second: hospital_sprites_A_er_18
+  - first:
+      213: -3695814425948731748
+    second: hospital_sprites_A_er_19
+  - first:
+      213: -22483929721691706
+    second: hospital_sprites_A_er_20
+  - first:
+      213: 8939726192391242284
+    second: hospital_sprites_A_er_21
+  - first:
+      213: -2004037550567926416
+    second: hospital_sprites_A_er_22
+  - first:
+      213: -3760824650348619088
+    second: hospital_sprites_A_er_23
+  - first:
+      213: 1681315218344955128
+    second: hospital_sprites_A_er_24
+  - first:
+      213: -2842620647503878999
+    second: hospital_sprites_A_er_25
+  - first:
+      213: 3446294200816763294
+    second: hospital_sprites_A_er_26
+  - first:
+      213: -5546698785167885702
+    second: hospital_sprites_A_er_27
+  - first:
+      213: -4871750154934391443
+    second: hospital_sprites_A_er_28
+  - first:
+      213: -8759612808482908357
+    second: hospital_sprites_A_er_29
+  - first:
+      213: 1825344438032671101
+    second: hospital_sprites_A_er_30
+  - first:
+      213: 3754415556743347977
+    second: hospital_sprites_A_er_31
+  - first:
+      213: -9098950436731068584
+    second: hospital_sprites_A_er_32
+  - first:
+      213: 7036364658433420169
+    second: hospital_sprites_A_er_33
+  - first:
+      213: -950659130331172049
+    second: hospital_sprites_A_er_34
+  - first:
+      213: -8518384733553749425
+    second: hospital_sprites_A_er_35
+  - first:
+      213: -2998239898692029560
+    second: hospital_sprites_A_er_36
+  - first:
+      213: -1708760888551154373
+    second: hospital_sprites_A_er_37
+  - first:
+      213: -1365611656884938597
+    second: hospital_sprites_A_er_38
+  - first:
+      213: -4566896886987996771
+    second: hospital_sprites_A_er_39
+  - first:
+      213: 8037951387265764911
+    second: hospital_sprites_A_er_40
+  - first:
+      213: -4606048461836439341
+    second: hospital_sprites_A_er_41
+  - first:
+      213: -358464246022955560
+    second: hospital_sprites_A_er_42
+  - first:
+      213: -1944778419072162142
+    second: hospital_sprites_A_er_43
+  - first:
+      213: 5726474806971836703
+    second: hospital_sprites_A_er_44
+  - first:
+      213: -2279446118643581318
+    second: hospital_sprites_A_er_45
+  - first:
+      213: 410045196837305016
+    second: hospital_sprites_A_er_46
+  - first:
+      213: -6198501634908006652
+    second: hospital_sprites_A_er_47
+  - first:
+      213: 181321255740750847
+    second: hospital_sprites_A_er_48
+  - first:
+      213: 811656590590384734
+    second: hospital_sprites_A_er_49
+  - first:
+      213: -9189158608768709955
+    second: hospital_sprites_A_er_50
+  - first:
+      213: -3329188795806262727
+    second: hospital_sprites_A_er_51
+  - first:
+      213: 6359652492508713780
+    second: hospital_sprites_A_er_52
+  - first:
+      213: 6780007699924134474
+    second: hospital_sprites_A_er_53
+  - first:
+      213: 4446032911768490421
+    second: hospital_sprites_A_er_54
+  - first:
+      213: -2236248953729395558
+    second: hospital_sprites_A_er_55
+  - first:
+      213: -8846286525179181876
+    second: hospital_sprites_A_er_56
+  - first:
+      213: 6054603796092056081
+    second: hospital_sprites_A_er_57
+  - first:
+      213: -4055809193028967673
+    second: hospital_sprites_A_er_58
+  - first:
+      213: 2290531266109253491
+    second: hospital_sprites_A_er_59
+  - first:
+      213: 6475698955135959246
+    second: hospital_sprites_A_er_60
+  - first:
+      213: 6026467240882429686
+    second: hospital_sprites_A_er_61
+  - first:
+      213: -4046853722154869004
+    second: hospital_sprites_A_er_62
+  - first:
+      213: 9136997593794686001
+    second: hospital_sprites_A_er_63
+  - first:
+      213: 118057204992060288
+    second: hospital_sprites_A_er_64
+  - first:
+      213: 1319092919163508721
+    second: hospital_sprites_A_er_65
+  - first:
+      213: 7733302890509715733
+    second: hospital_sprites_A_er_66
+  - first:
+      213: 1158558196641102172
+    second: hospital_sprites_A_er_67
+  - first:
+      213: 7665116401832423401
+    second: hospital_sprites_A_er_68
+  - first:
+      213: 405218048648853751
+    second: hospital_sprites_A_er_69
+  - first:
+      213: 2907668729711777847
+    second: hospital_sprites_A_er_70
+  - first:
+      213: 4024230471742036307
+    second: hospital_sprites_A_er_71
+  - first:
+      213: 5002493429841317105
+    second: hospital_sprites_A_er_72
+  - first:
+      213: 1398166773045864445
+    second: hospital_sprites_A_er_73
+  - first:
+      213: 8411748498059904798
+    second: hospital_sprites_A_er_74
+  - first:
+      213: 1138870832128468746
+    second: hospital_sprites_A_er_75
+  - first:
+      213: 7528742840327503396
+    second: hospital_sprites_A_er_76
+  - first:
+      213: 8287656436312822121
+    second: hospital_sprites_A_er_77
+  - first:
+      213: 1190994400634684848
+    second: hospital_sprites_A_er_78
+  - first:
+      213: 5178711352378233988
+    second: hospital_sprites_A_er_79
+  - first:
+      213: 5403321081643861005
+    second: hospital_sprites_A_er_80
+  - first:
+      213: 4019707154262037402
+    second: hospital_sprites_A_er_81
+  - first:
+      213: -1396964712554667363
+    second: hospital_sprites_A_er_82
+  - first:
+      213: -5631555076167337157
+    second: hospital_sprites_A_er_83
+  - first:
+      213: -7333916166547250598
+    second: hospital_sprites_A_er_84
+  - first:
+      213: 7645363762827398340
+    second: hospital_sprites_A_er_85
+  - first:
+      213: 4972350295954683079
+    second: hospital_sprites_A_er_86
+  - first:
+      213: 3501854365620614219
+    second: hospital_sprites_A_er_87
+  - first:
+      213: -6150457471542160646
+    second: hospital_sprites_A_er_88
+  - first:
+      213: 5315741489724440458
+    second: hospital_sprites_A_er_89
+  - first:
+      213: -4412803432633266968
+    second: hospital_sprites_A_er_90
+  - first:
+      213: 2855171841851747863
+    second: hospital_sprites_A_er_91
+  - first:
+      213: 1698672968000337471
+    second: hospital_sprites_A_er_92
+  - first:
+      213: -6820251677766294296
+    second: hospital_sprites_A_er_93
+  - first:
+      213: -8146985785356917799
+    second: hospital_sprites_A_er_94
+  - first:
+      213: 4819473401924094000
+    second: hospital_sprites_A_er_95
+  - first:
+      213: -3902466970222651935
+    second: hospital_sprites_A_er_96
+  - first:
+      213: -1493147688448660894
+    second: hospital_sprites_A_er_97
+  - first:
+      213: -3822189175557371973
+    second: hospital_sprites_A_er_98
+  - first:
+      213: -4538421508203237657
+    second: hospital_sprites_A_er_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floor_white_01
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 651
+        width: 250
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06d20083fb60f440800000000000000
+      internalID: 4967589082558551565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ceiling_light_glare
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 653
+        width: 228
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92716632dd3057e60800000000000000
+      internalID: 7959272164763768617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_white_02
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 652
+        width: 245
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1a8cb2cfe10bff0800000000000000
+      internalID: -22483929721691706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_white
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 652
+        width: 262
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c224cb67b99401c70800000000000000
+      internalID: 8939726192391242284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor_silhouette_coat
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 246
+        width: 194
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c2bb3d6e22dce70800000000000000
+      internalID: 9136997593794686001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: doctor_portrait_andrey
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 167
+        width: 334
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b2ab6076c63a100800000000000000
+      internalID: 118057204992060288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monitor_icon
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 196
+        width: 277
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f75978650c5e4210800000000000000
+      internalID: 1319092919163508721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iv_pole
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 165
+        width: 138
+        height: 329
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51945519106325b60800000000000000
+      internalID: 7733302890509715733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0f1f3f61a1651fa43b47b193889ed026
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ceiling_light_glare: 7959272164763768617
+      doctor_portrait_andrey: 118057204992060288
+      doctor_silhouette_coat: 9136997593794686001
+      floor_white_01: 4967589082558551565
+      floor_white_02: -22483929721691706
+      hospital_sprites_A_er_1: -418097139314964968
+      hospital_sprites_A_er_10: -1342105578162717605
+      hospital_sprites_A_er_11: 7451768971211789671
+      hospital_sprites_A_er_12: 3758903610260349284
+      hospital_sprites_A_er_13: -4348875301824674641
+      hospital_sprites_A_er_14: -6669554070740858652
+      hospital_sprites_A_er_15: 4538335375325110497
+      hospital_sprites_A_er_16: 353908234239272080
+      hospital_sprites_A_er_18: 5593041744639887971
+      hospital_sprites_A_er_19: -3695814425948731748
+      hospital_sprites_A_er_2: 4246006622567389537
+      hospital_sprites_A_er_22: -2004037550567926416
+      hospital_sprites_A_er_23: -3760824650348619088
+      hospital_sprites_A_er_24: 1681315218344955128
+      hospital_sprites_A_er_25: -2842620647503878999
+      hospital_sprites_A_er_26: 3446294200816763294
+      hospital_sprites_A_er_27: -5546698785167885702
+      hospital_sprites_A_er_28: -4871750154934391443
+      hospital_sprites_A_er_29: -8759612808482908357
+      hospital_sprites_A_er_3: -5883367609368787685
+      hospital_sprites_A_er_30: 1825344438032671101
+      hospital_sprites_A_er_31: 3754415556743347977
+      hospital_sprites_A_er_32: -9098950436731068584
+      hospital_sprites_A_er_33: 7036364658433420169
+      hospital_sprites_A_er_34: -950659130331172049
+      hospital_sprites_A_er_35: -8518384733553749425
+      hospital_sprites_A_er_36: -2998239898692029560
+      hospital_sprites_A_er_37: -1708760888551154373
+      hospital_sprites_A_er_38: -1365611656884938597
+      hospital_sprites_A_er_39: -4566896886987996771
+      hospital_sprites_A_er_4: 8552506268697891790
+      hospital_sprites_A_er_40: 8037951387265764911
+      hospital_sprites_A_er_41: -4606048461836439341
+      hospital_sprites_A_er_42: -358464246022955560
+      hospital_sprites_A_er_43: -1944778419072162142
+      hospital_sprites_A_er_44: 5726474806971836703
+      hospital_sprites_A_er_45: -2279446118643581318
+      hospital_sprites_A_er_46: 410045196837305016
+      hospital_sprites_A_er_47: -6198501634908006652
+      hospital_sprites_A_er_48: 181321255740750847
+      hospital_sprites_A_er_49: 811656590590384734
+      hospital_sprites_A_er_5: 9056040607031461448
+      hospital_sprites_A_er_50: -9189158608768709955
+      hospital_sprites_A_er_51: -3329188795806262727
+      hospital_sprites_A_er_52: 6359652492508713780
+      hospital_sprites_A_er_53: 6780007699924134474
+      hospital_sprites_A_er_54: 4446032911768490421
+      hospital_sprites_A_er_55: -2236248953729395558
+      hospital_sprites_A_er_56: -8846286525179181876
+      hospital_sprites_A_er_57: 6054603796092056081
+      hospital_sprites_A_er_58: -4055809193028967673
+      hospital_sprites_A_er_59: 2290531266109253491
+      hospital_sprites_A_er_6: 361330751897552221
+      hospital_sprites_A_er_60: 6475698955135959246
+      hospital_sprites_A_er_61: 6026467240882429686
+      hospital_sprites_A_er_62: -4046853722154869004
+      hospital_sprites_A_er_67: 1158558196641102172
+      hospital_sprites_A_er_68: 7665116401832423401
+      hospital_sprites_A_er_69: 405218048648853751
+      hospital_sprites_A_er_7: 5669645669438287140
+      hospital_sprites_A_er_70: 2907668729711777847
+      hospital_sprites_A_er_71: 4024230471742036307
+      hospital_sprites_A_er_72: 5002493429841317105
+      hospital_sprites_A_er_73: 1398166773045864445
+      hospital_sprites_A_er_74: 8411748498059904798
+      hospital_sprites_A_er_75: 1138870832128468746
+      hospital_sprites_A_er_76: 7528742840327503396
+      hospital_sprites_A_er_77: 8287656436312822121
+      hospital_sprites_A_er_78: 1190994400634684848
+      hospital_sprites_A_er_79: 5178711352378233988
+      hospital_sprites_A_er_8: -4983807601635136375
+      hospital_sprites_A_er_80: 5403321081643861005
+      hospital_sprites_A_er_81: 4019707154262037402
+      hospital_sprites_A_er_82: -1396964712554667363
+      hospital_sprites_A_er_83: -5631555076167337157
+      hospital_sprites_A_er_84: -7333916166547250598
+      hospital_sprites_A_er_85: 7645363762827398340
+      hospital_sprites_A_er_86: 4972350295954683079
+      hospital_sprites_A_er_87: 3501854365620614219
+      hospital_sprites_A_er_88: -6150457471542160646
+      hospital_sprites_A_er_89: 5315741489724440458
+      hospital_sprites_A_er_9: 4028578007184232060
+      hospital_sprites_A_er_90: -4412803432633266968
+      hospital_sprites_A_er_91: 2855171841851747863
+      hospital_sprites_A_er_92: 1698672968000337471
+      hospital_sprites_A_er_93: -6820251677766294296
+      hospital_sprites_A_er_94: -8146985785356917799
+      hospital_sprites_A_er_95: 4819473401924094000
+      hospital_sprites_A_er_96: -3902466970222651935
+      hospital_sprites_A_er_97: -1493147688448660894
+      hospital_sprites_A_er_98: -3822189175557371973
+      hospital_sprites_A_er_99: -4538421508203237657
+      iv_pole: 7733302890509715733
+      monitor_icon: 1319092919163508721
+      wall_white: 8939726192391242284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

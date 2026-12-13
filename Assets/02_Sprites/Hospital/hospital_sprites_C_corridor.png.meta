@@ -1,0 +1,564 @@
+fileFormatVersion: 2
+guid: ca0a52846d1785a4e952b3caed4d96df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6505757300833651298
+    second: hospital_sprites_C_corridor_0
+  - first:
+      213: 7749930846836441627
+    second: hospital_sprites_C_corridor_1
+  - first:
+      213: 1838605132245703504
+    second: hospital_sprites_C_corridor_2
+  - first:
+      213: -8986470413430711067
+    second: hospital_sprites_C_corridor_3
+  - first:
+      213: 7094305396306170055
+    second: hospital_sprites_C_corridor_4
+  - first:
+      213: 8191226244562529335
+    second: hospital_sprites_C_corridor_5
+  - first:
+      213: 9173741473396881889
+    second: hospital_sprites_C_corridor_6
+  - first:
+      213: -3370989437627165921
+    second: hospital_sprites_C_corridor_7
+  - first:
+      213: 6490940624319471815
+    second: hospital_sprites_C_corridor_8
+  - first:
+      213: 3980591464147991303
+    second: hospital_sprites_C_corridor_9
+  - first:
+      213: -7997211549327302660
+    second: hospital_sprites_C_corridor_10
+  - first:
+      213: 3865113296634895933
+    second: hospital_sprites_C_corridor_11
+  - first:
+      213: -3964070501348081105
+    second: hospital_sprites_C_corridor_12
+  - first:
+      213: 966726450307919393
+    second: hospital_sprites_C_corridor_13
+  - first:
+      213: 5397563236033578738
+    second: hospital_sprites_C_corridor_14
+  - first:
+      213: -6105950451129894059
+    second: hospital_sprites_C_corridor_15
+  - first:
+      213: -6822270620328070602
+    second: hospital_sprites_C_corridor_16
+  - first:
+      213: 1713064056638982440
+    second: hospital_sprites_C_corridor_17
+  - first:
+      213: -5952882684591633651
+    second: hospital_sprites_C_corridor_18
+  - first:
+      213: -7918343253007037715
+    second: hospital_sprites_C_corridor_19
+  - first:
+      213: 1783346325405805132
+    second: hospital_sprites_C_corridor_20
+  - first:
+      213: -9075360711087439229
+    second: hospital_sprites_C_corridor_21
+  - first:
+      213: 7820326788949353346
+    second: hospital_sprites_C_corridor_22
+  - first:
+      213: 2571429773667636500
+    second: hospital_sprites_C_corridor_23
+  - first:
+      213: -7190212088929925258
+    second: hospital_sprites_C_corridor_24
+  - first:
+      213: -963996468574731936
+    second: hospital_sprites_C_corridor_25
+  - first:
+      213: 1721318315821766397
+    second: hospital_sprites_C_corridor_26
+  - first:
+      213: -1106486333351364896
+    second: hospital_sprites_C_corridor_27
+  - first:
+      213: 5418409006858955167
+    second: hospital_sprites_C_corridor_28
+  - first:
+      213: 1472160625988642933
+    second: hospital_sprites_C_corridor_29
+  - first:
+      213: -3730135839934881348
+    second: hospital_sprites_C_corridor_30
+  - first:
+      213: -4277252396416936929
+    second: hospital_sprites_C_corridor_31
+  - first:
+      213: -6300639236870484810
+    second: hospital_sprites_C_corridor_32
+  - first:
+      213: 4900218950229846411
+    second: hospital_sprites_C_corridor_33
+  - first:
+      213: 3604077893779037680
+    second: hospital_sprites_C_corridor_34
+  - first:
+      213: 6654365097652591754
+    second: hospital_sprites_C_corridor_35
+  - first:
+      213: -3302358001124725728
+    second: hospital_sprites_C_corridor_36
+  - first:
+      213: -4997007844717495322
+    second: hospital_sprites_C_corridor_37
+  - first:
+      213: -2838177500026468936
+    second: hospital_sprites_C_corridor_38
+  - first:
+      213: 1231367114864361522
+    second: hospital_sprites_C_corridor_39
+  - first:
+      213: -8544498818620845040
+    second: hospital_sprites_C_corridor_40
+  - first:
+      213: 4124954732245148690
+    second: hospital_sprites_C_corridor_41
+  - first:
+      213: -4984583549299268394
+    second: hospital_sprites_C_corridor_42
+  - first:
+      213: -4162633299753481423
+    second: hospital_sprites_C_corridor_43
+  - first:
+      213: 18993539654580697
+    second: hospital_sprites_C_corridor_44
+  - first:
+      213: 8755475862223918509
+    second: hospital_sprites_C_corridor_45
+  - first:
+      213: 4060926229622762359
+    second: hospital_sprites_C_corridor_46
+  - first:
+      213: -3736617427093366712
+    second: hospital_sprites_C_corridor_47
+  - first:
+      213: 4490442521597541384
+    second: hospital_sprites_C_corridor_48
+  - first:
+      213: 2088036628806125974
+    second: hospital_sprites_C_corridor_49
+  - first:
+      213: 2640591502401671489
+    second: hospital_sprites_C_corridor_50
+  - first:
+      213: 5222808909471755579
+    second: hospital_sprites_C_corridor_51
+  - first:
+      213: -7939297049496161578
+    second: hospital_sprites_C_corridor_52
+  - first:
+      213: -4420394814566910720
+    second: hospital_sprites_C_corridor_53
+  - first:
+      213: -3830218742308747259
+    second: hospital_sprites_C_corridor_54
+  - first:
+      213: -1734791368744679660
+    second: hospital_sprites_C_corridor_55
+  - first:
+      213: 5890582734278345726
+    second: hospital_sprites_C_corridor_56
+  - first:
+      213: -7156206745756403934
+    second: hospital_sprites_C_corridor_57
+  - first:
+      213: -4302177256578175872
+    second: hospital_sprites_C_corridor_58
+  - first:
+      213: 4529492378413866998
+    second: hospital_sprites_C_corridor_59
+  - first:
+      213: 4246580248794807768
+    second: hospital_sprites_C_corridor_60
+  - first:
+      213: -3712757471617555759
+    second: hospital_sprites_C_corridor_61
+  - first:
+      213: 3723817255577204097
+    second: hospital_sprites_C_corridor_62
+  - first:
+      213: -8287913530797663430
+    second: hospital_sprites_C_corridor_63
+  - first:
+      213: -4044109130140121313
+    second: hospital_sprites_C_corridor_64
+  - first:
+      213: 7364964400756048488
+    second: hospital_sprites_C_corridor_65
+  - first:
+      213: 6669151401613943191
+    second: hospital_sprites_C_corridor_66
+  - first:
+      213: 1217667509815471654
+    second: hospital_sprites_C_corridor_67
+  - first:
+      213: -8139440799051087529
+    second: hospital_sprites_C_corridor_68
+  - first:
+      213: -4372099085783983664
+    second: hospital_sprites_C_corridor_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: corridor_floor
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 611
+        width: 265
+        height: 267
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a081fcbc7194a50800000000000000
+      internalID: 6505757300833651298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: calendar_red
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 635
+        width: 169
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4aaf4dc808bfb810800000000000000
+      internalID: 1783346325405805132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: corridor_wall
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 616
+        width: 263
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415925051cd8fa320800000000000000
+      internalID: 2571429773667636500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nurse_desk
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 599
+        width: 284
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677cc93533c373c90800000000000000
+      internalID: -7190212088929925258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulletin_board
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 215
+        width: 256
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848d09c5f3ed42cc0800000000000000
+      internalID: -3736617427093366712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_cooler
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 221
+        width: 101
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c71289ea1415e30800000000000000
+      internalID: 4490442521597541384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: npc_nurse_natasha
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 226
+        width: 104
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6994ef140423afc10800000000000000
+      internalID: 2088036628806125974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6cc2c2b6b7e82a34c876e09cd5075e4f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bulletin_board: -3736617427093366712
+      calendar_red: 1783346325405805132
+      corridor_floor: 6505757300833651298
+      corridor_wall: 2571429773667636500
+      hospital_sprites_C_corridor_1: 7749930846836441627
+      hospital_sprites_C_corridor_10: -7997211549327302660
+      hospital_sprites_C_corridor_11: 3865113296634895933
+      hospital_sprites_C_corridor_12: -3964070501348081105
+      hospital_sprites_C_corridor_13: 966726450307919393
+      hospital_sprites_C_corridor_14: 5397563236033578738
+      hospital_sprites_C_corridor_15: -6105950451129894059
+      hospital_sprites_C_corridor_16: -6822270620328070602
+      hospital_sprites_C_corridor_17: 1713064056638982440
+      hospital_sprites_C_corridor_18: -5952882684591633651
+      hospital_sprites_C_corridor_19: -7918343253007037715
+      hospital_sprites_C_corridor_2: 1838605132245703504
+      hospital_sprites_C_corridor_21: -9075360711087439229
+      hospital_sprites_C_corridor_22: 7820326788949353346
+      hospital_sprites_C_corridor_25: -963996468574731936
+      hospital_sprites_C_corridor_26: 1721318315821766397
+      hospital_sprites_C_corridor_27: -1106486333351364896
+      hospital_sprites_C_corridor_28: 5418409006858955167
+      hospital_sprites_C_corridor_29: 1472160625988642933
+      hospital_sprites_C_corridor_3: -8986470413430711067
+      hospital_sprites_C_corridor_30: -3730135839934881348
+      hospital_sprites_C_corridor_31: -4277252396416936929
+      hospital_sprites_C_corridor_32: -6300639236870484810
+      hospital_sprites_C_corridor_33: 4900218950229846411
+      hospital_sprites_C_corridor_34: 3604077893779037680
+      hospital_sprites_C_corridor_35: 6654365097652591754
+      hospital_sprites_C_corridor_36: -3302358001124725728
+      hospital_sprites_C_corridor_37: -4997007844717495322
+      hospital_sprites_C_corridor_38: -2838177500026468936
+      hospital_sprites_C_corridor_39: 1231367114864361522
+      hospital_sprites_C_corridor_4: 7094305396306170055
+      hospital_sprites_C_corridor_40: -8544498818620845040
+      hospital_sprites_C_corridor_41: 4124954732245148690
+      hospital_sprites_C_corridor_42: -4984583549299268394
+      hospital_sprites_C_corridor_43: -4162633299753481423
+      hospital_sprites_C_corridor_44: 18993539654580697
+      hospital_sprites_C_corridor_45: 8755475862223918509
+      hospital_sprites_C_corridor_46: 4060926229622762359
+      hospital_sprites_C_corridor_5: 8191226244562529335
+      hospital_sprites_C_corridor_50: 2640591502401671489
+      hospital_sprites_C_corridor_51: 5222808909471755579
+      hospital_sprites_C_corridor_52: -7939297049496161578
+      hospital_sprites_C_corridor_53: -4420394814566910720
+      hospital_sprites_C_corridor_54: -3830218742308747259
+      hospital_sprites_C_corridor_55: -1734791368744679660
+      hospital_sprites_C_corridor_56: 5890582734278345726
+      hospital_sprites_C_corridor_57: -7156206745756403934
+      hospital_sprites_C_corridor_58: -4302177256578175872
+      hospital_sprites_C_corridor_59: 4529492378413866998
+      hospital_sprites_C_corridor_6: 9173741473396881889
+      hospital_sprites_C_corridor_60: 4246580248794807768
+      hospital_sprites_C_corridor_61: -3712757471617555759
+      hospital_sprites_C_corridor_62: 3723817255577204097
+      hospital_sprites_C_corridor_63: -8287913530797663430
+      hospital_sprites_C_corridor_64: -4044109130140121313
+      hospital_sprites_C_corridor_65: 7364964400756048488
+      hospital_sprites_C_corridor_66: 6669151401613943191
+      hospital_sprites_C_corridor_67: 1217667509815471654
+      hospital_sprites_C_corridor_68: -8139440799051087529
+      hospital_sprites_C_corridor_69: -4372099085783983664
+      hospital_sprites_C_corridor_7: -3370989437627165921
+      hospital_sprites_C_corridor_8: 6490940624319471815
+      hospital_sprites_C_corridor_9: 3980591464147991303
+      npc_nurse_natasha: 2088036628806125974
+      nurse_desk: -7190212088929925258
+      water_cooler: 4490442521597541384
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

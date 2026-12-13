@@ -1,0 +1,464 @@
+fileFormatVersion: 2
+guid: 90a9ed739e83e164ebb502a782302ce9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1998697273566137194
+    second: hospital_sprites_D_dispensary_0
+  - first:
+      213: -5666253434271450580
+    second: hospital_sprites_D_dispensary_1
+  - first:
+      213: 324885200248241498
+    second: hospital_sprites_D_dispensary_2
+  - first:
+      213: -2728420624454721380
+    second: hospital_sprites_D_dispensary_3
+  - first:
+      213: 6921329435275262844
+    second: hospital_sprites_D_dispensary_4
+  - first:
+      213: 1397120213843475176
+    second: hospital_sprites_D_dispensary_5
+  - first:
+      213: 7313842736069776317
+    second: hospital_sprites_D_dispensary_6
+  - first:
+      213: 5382567987869453527
+    second: hospital_sprites_D_dispensary_7
+  - first:
+      213: -2692007047407854582
+    second: hospital_sprites_D_dispensary_8
+  - first:
+      213: -8107504568099984989
+    second: hospital_sprites_D_dispensary_9
+  - first:
+      213: -5330078727475327022
+    second: hospital_sprites_D_dispensary_10
+  - first:
+      213: 437640488345315204
+    second: hospital_sprites_D_dispensary_11
+  - first:
+      213: 3630774500630629985
+    second: hospital_sprites_D_dispensary_12
+  - first:
+      213: 5470738931552025198
+    second: hospital_sprites_D_dispensary_13
+  - first:
+      213: -4448765390937650759
+    second: hospital_sprites_D_dispensary_14
+  - first:
+      213: -4627816466761660319
+    second: hospital_sprites_D_dispensary_15
+  - first:
+      213: -1285903221642864630
+    second: hospital_sprites_D_dispensary_16
+  - first:
+      213: 6068722395961711220
+    second: hospital_sprites_D_dispensary_17
+  - first:
+      213: -3829594415507090235
+    second: hospital_sprites_D_dispensary_18
+  - first:
+      213: -3782946213257117382
+    second: hospital_sprites_D_dispensary_19
+  - first:
+      213: -6862677116779495572
+    second: hospital_sprites_D_dispensary_20
+  - first:
+      213: -8893203399374441943
+    second: hospital_sprites_D_dispensary_21
+  - first:
+      213: 2344877227077818667
+    second: hospital_sprites_D_dispensary_22
+  - first:
+      213: -5250374642119812136
+    second: hospital_sprites_D_dispensary_23
+  - first:
+      213: 2596534578824890211
+    second: hospital_sprites_D_dispensary_24
+  - first:
+      213: 4768412858924149641
+    second: hospital_sprites_D_dispensary_25
+  - first:
+      213: -593367139515356471
+    second: hospital_sprites_D_dispensary_26
+  - first:
+      213: -7070542987315578717
+    second: hospital_sprites_D_dispensary_27
+  - first:
+      213: -9122618682707525305
+    second: hospital_sprites_D_dispensary_28
+  - first:
+      213: -5178559917083784824
+    second: hospital_sprites_D_dispensary_29
+  - first:
+      213: -690507471711379600
+    second: hospital_sprites_D_dispensary_30
+  - first:
+      213: 1673599671255727387
+    second: hospital_sprites_D_dispensary_31
+  - first:
+      213: 3287560618807040825
+    second: hospital_sprites_D_dispensary_32
+  - first:
+      213: -8574289767585667031
+    second: hospital_sprites_D_dispensary_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floor_dispensary
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 492
+        width: 317
+        height: 344
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b837ca49cccbb10800000000000000
+      internalID: 1998697273566137194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_crack_tape
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 491
+        width: 295
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca2ccbfabfe3c7f0800000000000000
+      internalID: -593367139515356471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flower_pot_wilted
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 493
+        width: 306
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8fce74d9260ed90800000000000000
+      internalID: -7070542987315578717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: schedule_board
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 507
+        width: 327
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74140eb44a2f56180800000000000000
+      internalID: -9122618682707525305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magnets_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 220
+        width: 104
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889052e413f0228b0800000000000000
+      internalID: -5178559917083784824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magnets_2
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 220
+        width: 97
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fd3e9ec13da66f0800000000000000
+      internalID: -690507471711379600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magnets_03
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 220
+        width: 101
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d786da802d93710800000000000000
+      internalID: 1673599671255727387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magnets_04
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 217
+        width: 91
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b9e8de6f2cf9d20800000000000000
+      internalID: 3287560618807040825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: brochure
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 87
+        width: 219
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9282ac982e0020980800000000000000
+      internalID: -8574289767585667031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d174a66c1950e849ab5a972b6e617f6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      brochure: -8574289767585667031
+      floor_dispensary: 1998697273566137194
+      flower_pot_wilted: -7070542987315578717
+      hospital_sprites_D_dispensary_1: -5666253434271450580
+      hospital_sprites_D_dispensary_10: -5330078727475327022
+      hospital_sprites_D_dispensary_11: 437640488345315204
+      hospital_sprites_D_dispensary_12: 3630774500630629985
+      hospital_sprites_D_dispensary_13: 5470738931552025198
+      hospital_sprites_D_dispensary_14: -4448765390937650759
+      hospital_sprites_D_dispensary_15: -4627816466761660319
+      hospital_sprites_D_dispensary_16: -1285903221642864630
+      hospital_sprites_D_dispensary_17: 6068722395961711220
+      hospital_sprites_D_dispensary_18: -3829594415507090235
+      hospital_sprites_D_dispensary_19: -3782946213257117382
+      hospital_sprites_D_dispensary_2: 324885200248241498
+      hospital_sprites_D_dispensary_20: -6862677116779495572
+      hospital_sprites_D_dispensary_21: -8893203399374441943
+      hospital_sprites_D_dispensary_22: 2344877227077818667
+      hospital_sprites_D_dispensary_23: -5250374642119812136
+      hospital_sprites_D_dispensary_24: 2596534578824890211
+      hospital_sprites_D_dispensary_25: 4768412858924149641
+      hospital_sprites_D_dispensary_3: -2728420624454721380
+      hospital_sprites_D_dispensary_4: 6921329435275262844
+      hospital_sprites_D_dispensary_5: 1397120213843475176
+      hospital_sprites_D_dispensary_6: 7313842736069776317
+      hospital_sprites_D_dispensary_7: 5382567987869453527
+      hospital_sprites_D_dispensary_8: -2692007047407854582
+      hospital_sprites_D_dispensary_9: -8107504568099984989
+      magnets_03: 1673599671255727387
+      magnets_04: 3287560618807040825
+      magnets_1: -5178559917083784824
+      magnets_2: -690507471711379600
+      schedule_board: -9122618682707525305
+      wall_crack_tape: -593367139515356471
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2730 @@
+fileFormatVersion: 2
+guid: d2e6830ea7564134abb2cdc367818d31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4967589082558551565
+    second: hospital_sprites_A_er_0
+  - first:
+      213: -418097139314964968
+    second: hospital_sprites_A_er_1
+  - first:
+      213: 4246006622567389537
+    second: hospital_sprites_A_er_2
+  - first:
+      213: -5883367609368787685
+    second: hospital_sprites_A_er_3
+  - first:
+      213: 8552506268697891790
+    second: hospital_sprites_A_er_4
+  - first:
+      213: 9056040607031461448
+    second: hospital_sprites_A_er_5
+  - first:
+      213: 361330751897552221
+    second: hospital_sprites_A_er_6
+  - first:
+      213: 5669645669438287140
+    second: hospital_sprites_A_er_7
+  - first:
+      213: -4983807601635136375
+    second: hospital_sprites_A_er_8
+  - first:
+      213: 4028578007184232060
+    second: hospital_sprites_A_er_9
+  - first:
+      213: -1342105578162717605
+    second: hospital_sprites_A_er_10
+  - first:
+      213: 7451768971211789671
+    second: hospital_sprites_A_er_11
+  - first:
+      213: 3758903610260349284
+    second: hospital_sprites_A_er_12
+  - first:
+      213: -4348875301824674641
+    second: hospital_sprites_A_er_13
+  - first:
+      213: -6669554070740858652
+    second: hospital_sprites_A_er_14
+  - first:
+      213: 4538335375325110497
+    second: hospital_sprites_A_er_15
+  - first:
+      213: 353908234239272080
+    second: hospital_sprites_A_er_16
+  - first:
+      213: 7959272164763768617
+    second: hospital_sprites_A_er_17
+  - first:
+      213: 5593041744639887971
+    second: hospital_sprites_A_er_18
+  - first:
+      213: -3695814425948731748
+    second: hospital_sprites_A_er_19
+  - first:
+      213: -22483929721691706
+    second: hospital_sprites_A_er_20
+  - first:
+      213: 8939726192391242284
+    second: hospital_sprites_A_er_21
+  - first:
+      213: -2004037550567926416
+    second: hospital_sprites_A_er_22
+  - first:
+      213: -3760824650348619088
+    second: hospital_sprites_A_er_23
+  - first:
+      213: 1681315218344955128
+    second: hospital_sprites_A_er_24
+  - first:
+      213: -2842620647503878999
+    second: hospital_sprites_A_er_25
+  - first:
+      213: 3446294200816763294
+    second: hospital_sprites_A_er_26
+  - first:
+      213: -5546698785167885702
+    second: hospital_sprites_A_er_27
+  - first:
+      213: -4871750154934391443
+    second: hospital_sprites_A_er_28
+  - first:
+      213: -8759612808482908357
+    second: hospital_sprites_A_er_29
+  - first:
+      213: 1825344438032671101
+    second: hospital_sprites_A_er_30
+  - first:
+      213: 3754415556743347977
+    second: hospital_sprites_A_er_31
+  - first:
+      213: -9098950436731068584
+    second: hospital_sprites_A_er_32
+  - first:
+      213: 7036364658433420169
+    second: hospital_sprites_A_er_33
+  - first:
+      213: -950659130331172049
+    second: hospital_sprites_A_er_34
+  - first:
+      213: -8518384733553749425
+    second: hospital_sprites_A_er_35
+  - first:
+      213: -2998239898692029560
+    second: hospital_sprites_A_er_36
+  - first:
+      213: -1708760888551154373
+    second: hospital_sprites_A_er_37
+  - first:
+      213: -1365611656884938597
+    second: hospital_sprites_A_er_38
+  - first:
+      213: -4566896886987996771
+    second: hospital_sprites_A_er_39
+  - first:
+      213: 8037951387265764911
+    second: hospital_sprites_A_er_40
+  - first:
+      213: -4606048461836439341
+    second: hospital_sprites_A_er_41
+  - first:
+      213: -358464246022955560
+    second: hospital_sprites_A_er_42
+  - first:
+      213: -1944778419072162142
+    second: hospital_sprites_A_er_43
+  - first:
+      213: 5726474806971836703
+    second: hospital_sprites_A_er_44
+  - first:
+      213: -2279446118643581318
+    second: hospital_sprites_A_er_45
+  - first:
+      213: 410045196837305016
+    second: hospital_sprites_A_er_46
+  - first:
+      213: -6198501634908006652
+    second: hospital_sprites_A_er_47
+  - first:
+      213: 181321255740750847
+    second: hospital_sprites_A_er_48
+  - first:
+      213: 811656590590384734
+    second: hospital_sprites_A_er_49
+  - first:
+      213: -9189158608768709955
+    second: hospital_sprites_A_er_50
+  - first:
+      213: -3329188795806262727
+    second: hospital_sprites_A_er_51
+  - first:
+      213: 6359652492508713780
+    second: hospital_sprites_A_er_52
+  - first:
+      213: 6780007699924134474
+    second: hospital_sprites_A_er_53
+  - first:
+      213: 4446032911768490421
+    second: hospital_sprites_A_er_54
+  - first:
+      213: -2236248953729395558
+    second: hospital_sprites_A_er_55
+  - first:
+      213: -8846286525179181876
+    second: hospital_sprites_A_er_56
+  - first:
+      213: 6054603796092056081
+    second: hospital_sprites_A_er_57
+  - first:
+      213: -4055809193028967673
+    second: hospital_sprites_A_er_58
+  - first:
+      213: 2290531266109253491
+    second: hospital_sprites_A_er_59
+  - first:
+      213: 6475698955135959246
+    second: hospital_sprites_A_er_60
+  - first:
+      213: 6026467240882429686
+    second: hospital_sprites_A_er_61
+  - first:
+      213: -4046853722154869004
+    second: hospital_sprites_A_er_62
+  - first:
+      213: 9136997593794686001
+    second: hospital_sprites_A_er_63
+  - first:
+      213: 118057204992060288
+    second: hospital_sprites_A_er_64
+  - first:
+      213: 1319092919163508721
+    second: hospital_sprites_A_er_65
+  - first:
+      213: 7733302890509715733
+    second: hospital_sprites_A_er_66
+  - first:
+      213: 1158558196641102172
+    second: hospital_sprites_A_er_67
+  - first:
+      213: 7665116401832423401
+    second: hospital_sprites_A_er_68
+  - first:
+      213: 405218048648853751
+    second: hospital_sprites_A_er_69
+  - first:
+      213: 2907668729711777847
+    second: hospital_sprites_A_er_70
+  - first:
+      213: 4024230471742036307
+    second: hospital_sprites_A_er_71
+  - first:
+      213: 5002493429841317105
+    second: hospital_sprites_A_er_72
+  - first:
+      213: 1398166773045864445
+    second: hospital_sprites_A_er_73
+  - first:
+      213: 8411748498059904798
+    second: hospital_sprites_A_er_74
+  - first:
+      213: 1138870832128468746
+    second: hospital_sprites_A_er_75
+  - first:
+      213: 7528742840327503396
+    second: hospital_sprites_A_er_76
+  - first:
+      213: 8287656436312822121
+    second: hospital_sprites_A_er_77
+  - first:
+      213: 1190994400634684848
+    second: hospital_sprites_A_er_78
+  - first:
+      213: 5178711352378233988
+    second: hospital_sprites_A_er_79
+  - first:
+      213: 5403321081643861005
+    second: hospital_sprites_A_er_80
+  - first:
+      213: 4019707154262037402
+    second: hospital_sprites_A_er_81
+  - first:
+      213: -1396964712554667363
+    second: hospital_sprites_A_er_82
+  - first:
+      213: -5631555076167337157
+    second: hospital_sprites_A_er_83
+  - first:
+      213: -7333916166547250598
+    second: hospital_sprites_A_er_84
+  - first:
+      213: 7645363762827398340
+    second: hospital_sprites_A_er_85
+  - first:
+      213: 4972350295954683079
+    second: hospital_sprites_A_er_86
+  - first:
+      213: 3501854365620614219
+    second: hospital_sprites_A_er_87
+  - first:
+      213: -6150457471542160646
+    second: hospital_sprites_A_er_88
+  - first:
+      213: 5315741489724440458
+    second: hospital_sprites_A_er_89
+  - first:
+      213: -4412803432633266968
+    second: hospital_sprites_A_er_90
+  - first:
+      213: 2855171841851747863
+    second: hospital_sprites_A_er_91
+  - first:
+      213: 1698672968000337471
+    second: hospital_sprites_A_er_92
+  - first:
+      213: -6820251677766294296
+    second: hospital_sprites_A_er_93
+  - first:
+      213: -8146985785356917799
+    second: hospital_sprites_A_er_94
+  - first:
+      213: 4819473401924094000
+    second: hospital_sprites_A_er_95
+  - first:
+      213: -3902466970222651935
+    second: hospital_sprites_A_er_96
+  - first:
+      213: -1493147688448660894
+    second: hospital_sprites_A_er_97
+  - first:
+      213: -3822189175557371973
+    second: hospital_sprites_A_er_98
+  - first:
+      213: -4538421508203237657
+    second: hospital_sprites_A_er_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 646
+        width: 343
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06d20083fb60f440800000000000000
+      internalID: 4967589082558551565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_1
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 937
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8164681fdde923af0800000000000000
+      internalID: -418097139314964968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_2
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 937
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169d514e688dcea30800000000000000
+      internalID: 4246006622567389537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_3
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 937
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15c888a4541a5ea0800000000000000
+      internalID: -5883367609368787685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_4
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 937
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec31a05632b90b670800000000000000
+      internalID: 8552506268697891790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_5
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 937
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8468f9d73f48dad70800000000000000
+      internalID: 9056040607031461448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_6
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 924
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5547498764b30500800000000000000
+      internalID: 361330751897552221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_7
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 937
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d633182b0aeae40800000000000000
+      internalID: 5669645669438287140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_8
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 937
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c65a34465f5dab0800000000000000
+      internalID: -4983807601635136375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_9
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 937
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7eca2c6a5268e730800000000000000
+      internalID: 4028578007184232060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_10
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 937
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c7a826612ef5de0800000000000000
+      internalID: -1342105578162717605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_11
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 937
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7655b5de5600a6760800000000000000
+      internalID: 7451768971211789671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_12
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 937
+        width: 13
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46160820bee4a2430800000000000000
+      internalID: 3758903610260349284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_13
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 937
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4454e44f0b5a3c0800000000000000
+      internalID: -4348875301824674641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_14
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 977
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e80b33d8ebf073a0800000000000000
+      internalID: -6669554070740858652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_15
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 937
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0a7dd8af76bfe30800000000000000
+      internalID: 4538335375325110497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_16
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 937
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094eae8f9a559e400800000000000000
+      internalID: 353908234239272080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_17
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 646
+        width: 347
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92716632dd3057e60800000000000000
+      internalID: 7959272164763768617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_18
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 956
+        width: 33
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a013365d97e9d40800000000000000
+      internalID: 5593041744639887971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_19
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 937
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96cf816c54d5bcc0800000000000000
+      internalID: -3695814425948731748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_20
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 646
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1a8cb2cfe10bff0800000000000000
+      internalID: -22483929721691706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_21
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 640
+        width: 278
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c224cb67b99401c70800000000000000
+      internalID: 8939726192391242284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_22
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 590
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075dad1377a3034e0800000000000000
+      internalID: -2004037550567926416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_23
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 591
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba107df7eddecbc0800000000000000
+      internalID: -3760824650348619088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 586
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcc8e8784b355710800000000000000
+      internalID: 1681315218344955128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_25
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 586
+        width: 87
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4275af49bfc88d0800000000000000
+      internalID: -2842620647503878999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_26
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 591
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e910c2ff052b3df20800000000000000
+      internalID: 3446294200816763294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_27
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 590
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a3af1b7da2603b0800000000000000
+      internalID: -5546698785167885702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_28
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 591
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d6ea4bb01146cb0800000000000000
+      internalID: -4871750154934391443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_29
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 586
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b371a64af8a9f6680800000000000000
+      internalID: -8759612808482908357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_30
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 586
+        width: 88
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d712ca5681de45910800000000000000
+      internalID: 1825344438032671101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_31
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 591
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f33ee9e0d5a1430800000000000000
+      internalID: 3754415556743347977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_32
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 590
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f52cd39c80ab180800000000000000
+      internalID: -9098950436731068584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_33
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 590
+        width: 71
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b6908606036a160800000000000000
+      internalID: 7036364658433420169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_34
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 586
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23f02ace849ec2f0800000000000000
+      internalID: -950659130331172049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_35
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 591
+        width: 67
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f421b68973e98c980800000000000000
+      internalID: -8518384733553749425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_36
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 591
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883fe0f82bc1466d0800000000000000
+      internalID: -2998239898692029560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_37
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 591
+        width: 66
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dd3d776034948e0800000000000000
+      internalID: -1708760888551154373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_38
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 586
+        width: 101
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b989d32fe6f5c0de0800000000000000
+      internalID: -1365611656884938597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_39
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 591
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d914e3d4a7f1f90c0800000000000000
+      internalID: -4566896886987996771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_40
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 591
+        width: 55
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e85d7233a8c8f60800000000000000
+      internalID: 8037951387265764911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_41
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 591
+        width: 141
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0310ee3570410c0800000000000000
+      internalID: -4606048461836439341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_42
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 590
+        width: 66
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd9f1fdaaa760bf0800000000000000
+      internalID: -358464246022955560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_43
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 554
+        width: 69
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6ab5ce452c205e0800000000000000
+      internalID: -1944778419072162142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_44
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 550
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19a7cc2f76887f40800000000000000
+      internalID: 5726474806971836703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_45
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 554
+        width: 68
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e3b9505d7cd50e0800000000000000
+      internalID: -2279446118643581318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_46
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 550
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bab75b1fe5c0b500800000000000000
+      internalID: 410045196837305016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_47
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 554
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40751a7aa9f7af9a0800000000000000
+      internalID: -6198501634908006652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_48
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 554
+        width: 67
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbb7aea8be248200800000000000000
+      internalID: 181321255740750847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_49
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 550
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a9eb96e55934b00800000000000000
+      internalID: 811656590590384734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_50
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 554
+        width: 67
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba4e9b7eec897080800000000000000
+      internalID: -9189158608768709955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_51
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 550
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ad1c3dd685cc1d0800000000000000
+      internalID: -3329188795806262727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_52
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 554
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433d8ee3f36024850800000000000000
+      internalID: 6359652492508713780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_53
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 554
+        width: 53
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a2460c41d671e50800000000000000
+      internalID: 6780007699924134474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_54
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 550
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b118ad806b73bd30800000000000000
+      internalID: 4446032911768490421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_55
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 554
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94de9bbc6f37f0e0800000000000000
+      internalID: -2236248953729395558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_56
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 554
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ce55664dab3580800000000000000
+      internalID: -8846286525179181876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_57
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 554
+        width: 52
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1127cc9e216460450800000000000000
+      internalID: 6054603796092056081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_58
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 548
+        width: 74
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703aebc070fd6b7c0800000000000000
+      internalID: -4055809193028967673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_59
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 550
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3772e5ffc0a99cf10800000000000000
+      internalID: 2290531266109253491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_60
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 548
+        width: 82
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec04f35d3ed4ed950800000000000000
+      internalID: 6475698955135959246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_61
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 548
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe5357a60052a350800000000000000
+      internalID: 6026467240882429686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_62
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 548
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4feddf81bffa6d7c0800000000000000
+      internalID: -4046853722154869004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_63
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 240
+        width: 199
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c2bb3d6e22dce70800000000000000
+      internalID: 9136997593794686001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_64
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 163
+        width: 344
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b2ab6076c63a100800000000000000
+      internalID: 118057204992060288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_65
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 192
+        width: 284
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f75978650c5e4210800000000000000
+      internalID: 1319092919163508721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_66
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 165
+        width: 154
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51945519106325b60800000000000000
+      internalID: 7733302890509715733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_67
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 115
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59f862aa86041010800000000000000
+      internalID: 1158558196641102172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_68
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 109
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efed3581c6ff5a60800000000000000
+      internalID: 7665116401832423401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_69
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 115
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8ba461baf9f9500800000000000000
+      internalID: 405218048648853751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_70
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 111
+        width: 53
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7385bfedd4d1a5820800000000000000
+      internalID: 2907668729711777847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_71
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 110
+        width: 78
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3599c72fa40f8d730800000000000000
+      internalID: 4024230471742036307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_72
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 111
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fccae4254d6c6540800000000000000
+      internalID: 5002493429841317105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_73
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 113
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df72724b549476310800000000000000
+      internalID: 1398166773045864445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_74
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 107
+        width: 94
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1749ce01b88cb470800000000000000
+      internalID: 8411748498059904798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_75
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 107
+        width: 69
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a072212ecf41ecf00800000000000000
+      internalID: 1138870832128468746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_76
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 108
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e7cfa69b77b7860800000000000000
+      internalID: 7528742840327503396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_77
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 108
+        width: 88
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961d7e27e9ba30370800000000000000
+      internalID: 8287656436312822121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_78
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 112
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b54f43e813478010800000000000000
+      internalID: 1190994400634684848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_79
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 112
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48499c8798a7ed740800000000000000
+      internalID: 5178711352378233988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_80
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 107
+        width: 96
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0403ce45e37cfa40800000000000000
+      internalID: 5403321081643861005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_81
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 107
+        width: 84
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9392e60c5ed8c730800000000000000
+      internalID: 4019707154262037402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_82
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 109
+        width: 83
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d926c60defbfc9ce0800000000000000
+      internalID: -1396964712554667363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_83
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 112
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b7ff7de72b8d1b0800000000000000
+      internalID: -5631555076167337157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_84
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 112
+        width: 83
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52e4707a12b83a90800000000000000
+      internalID: -7333916166547250598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_85
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 109
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc88fdd5d9c91a60800000000000000
+      internalID: 7645363762827398340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_86
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 0
+        width: 201
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4ff21ef36510540800000000000000
+      internalID: 4972350295954683079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_87
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 154
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44b7fdedf5199030800000000000000
+      internalID: 3501854365620614219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_88
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 79
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af21592248f25aaa0800000000000000
+      internalID: -6150457471542160646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_89
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 75
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fb4dc88be45c940800000000000000
+      internalID: 5315741489724440458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_90
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 73
+        width: 118
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec054678a292c2c0800000000000000
+      internalID: -4412803432633266968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_91
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 74
+        width: 80
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e654ea9ab9f9720800000000000000
+      internalID: 2855171841851747863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_92
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 68
+        width: 102
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36f73f7016e29710800000000000000
+      internalID: 1698672968000337471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_93
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 69
+        width: 96
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e46afbfb399951a0800000000000000
+      internalID: -6820251677766294296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_94
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 74
+        width: 71
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3e4a1c79710fe80800000000000000
+      internalID: -8146985785356917799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_95
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 74
+        width: 95
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038012e368532e240800000000000000
+      internalID: 4819473401924094000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_96
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 70
+        width: 85
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e51f2c77f6a7d9c0800000000000000
+      internalID: -3902466970222651935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_97
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 73
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a62d0a616474be0800000000000000
+      internalID: -1493147688448660894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_98
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 67
+        width: 55
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb74f86123bd4fac0800000000000000
+      internalID: -3822189175557371973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_A_er_99
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 67
+        width: 56
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eead821fa94401c0800000000000000
+      internalID: -4538421508203237657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hospital_sprites_A_er_0: 4967589082558551565
+      hospital_sprites_A_er_1: -418097139314964968
+      hospital_sprites_A_er_10: -1342105578162717605
+      hospital_sprites_A_er_11: 7451768971211789671
+      hospital_sprites_A_er_12: 3758903610260349284
+      hospital_sprites_A_er_13: -4348875301824674641
+      hospital_sprites_A_er_14: -6669554070740858652
+      hospital_sprites_A_er_15: 4538335375325110497
+      hospital_sprites_A_er_16: 353908234239272080
+      hospital_sprites_A_er_17: 7959272164763768617
+      hospital_sprites_A_er_18: 5593041744639887971
+      hospital_sprites_A_er_19: -3695814425948731748
+      hospital_sprites_A_er_2: 4246006622567389537
+      hospital_sprites_A_er_20: -22483929721691706
+      hospital_sprites_A_er_21: 8939726192391242284
+      hospital_sprites_A_er_22: -2004037550567926416
+      hospital_sprites_A_er_23: -3760824650348619088
+      hospital_sprites_A_er_24: 1681315218344955128
+      hospital_sprites_A_er_25: -2842620647503878999
+      hospital_sprites_A_er_26: 3446294200816763294
+      hospital_sprites_A_er_27: -5546698785167885702
+      hospital_sprites_A_er_28: -4871750154934391443
+      hospital_sprites_A_er_29: -8759612808482908357
+      hospital_sprites_A_er_3: -5883367609368787685
+      hospital_sprites_A_er_30: 1825344438032671101
+      hospital_sprites_A_er_31: 3754415556743347977
+      hospital_sprites_A_er_32: -9098950436731068584
+      hospital_sprites_A_er_33: 7036364658433420169
+      hospital_sprites_A_er_34: -950659130331172049
+      hospital_sprites_A_er_35: -8518384733553749425
+      hospital_sprites_A_er_36: -2998239898692029560
+      hospital_sprites_A_er_37: -1708760888551154373
+      hospital_sprites_A_er_38: -1365611656884938597
+      hospital_sprites_A_er_39: -4566896886987996771
+      hospital_sprites_A_er_4: 8552506268697891790
+      hospital_sprites_A_er_40: 8037951387265764911
+      hospital_sprites_A_er_41: -4606048461836439341
+      hospital_sprites_A_er_42: -358464246022955560
+      hospital_sprites_A_er_43: -1944778419072162142
+      hospital_sprites_A_er_44: 5726474806971836703
+      hospital_sprites_A_er_45: -2279446118643581318
+      hospital_sprites_A_er_46: 410045196837305016
+      hospital_sprites_A_er_47: -6198501634908006652
+      hospital_sprites_A_er_48: 181321255740750847
+      hospital_sprites_A_er_49: 811656590590384734
+      hospital_sprites_A_er_5: 9056040607031461448
+      hospital_sprites_A_er_50: -9189158608768709955
+      hospital_sprites_A_er_51: -3329188795806262727
+      hospital_sprites_A_er_52: 6359652492508713780
+      hospital_sprites_A_er_53: 6780007699924134474
+      hospital_sprites_A_er_54: 4446032911768490421
+      hospital_sprites_A_er_55: -2236248953729395558
+      hospital_sprites_A_er_56: -8846286525179181876
+      hospital_sprites_A_er_57: 6054603796092056081
+      hospital_sprites_A_er_58: -4055809193028967673
+      hospital_sprites_A_er_59: 2290531266109253491
+      hospital_sprites_A_er_6: 361330751897552221
+      hospital_sprites_A_er_60: 6475698955135959246
+      hospital_sprites_A_er_61: 6026467240882429686
+      hospital_sprites_A_er_62: -4046853722154869004
+      hospital_sprites_A_er_63: 9136997593794686001
+      hospital_sprites_A_er_64: 118057204992060288
+      hospital_sprites_A_er_65: 1319092919163508721
+      hospital_sprites_A_er_66: 7733302890509715733
+      hospital_sprites_A_er_67: 1158558196641102172
+      hospital_sprites_A_er_68: 7665116401832423401
+      hospital_sprites_A_er_69: 405218048648853751
+      hospital_sprites_A_er_7: 5669645669438287140
+      hospital_sprites_A_er_70: 2907668729711777847
+      hospital_sprites_A_er_71: 4024230471742036307
+      hospital_sprites_A_er_72: 5002493429841317105
+      hospital_sprites_A_er_73: 1398166773045864445
+      hospital_sprites_A_er_74: 8411748498059904798
+      hospital_sprites_A_er_75: 1138870832128468746
+      hospital_sprites_A_er_76: 7528742840327503396
+      hospital_sprites_A_er_77: 8287656436312822121
+      hospital_sprites_A_er_78: 1190994400634684848
+      hospital_sprites_A_er_79: 5178711352378233988
+      hospital_sprites_A_er_8: -4983807601635136375
+      hospital_sprites_A_er_80: 5403321081643861005
+      hospital_sprites_A_er_81: 4019707154262037402
+      hospital_sprites_A_er_82: -1396964712554667363
+      hospital_sprites_A_er_83: -5631555076167337157
+      hospital_sprites_A_er_84: -7333916166547250598
+      hospital_sprites_A_er_85: 7645363762827398340
+      hospital_sprites_A_er_86: 4972350295954683079
+      hospital_sprites_A_er_87: 3501854365620614219
+      hospital_sprites_A_er_88: -6150457471542160646
+      hospital_sprites_A_er_89: 5315741489724440458
+      hospital_sprites_A_er_9: 4028578007184232060
+      hospital_sprites_A_er_90: -4412803432633266968
+      hospital_sprites_A_er_91: 2855171841851747863
+      hospital_sprites_A_er_92: 1698672968000337471
+      hospital_sprites_A_er_93: -6820251677766294296
+      hospital_sprites_A_er_94: -8146985785356917799
+      hospital_sprites_A_er_95: 4819473401924094000
+      hospital_sprites_A_er_96: -3902466970222651935
+      hospital_sprites_A_er_97: -1493147688448660894
+      hospital_sprites_A_er_98: -3822189175557371973
+      hospital_sprites_A_er_99: -4538421508203237657
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Prince\\Faceless_URP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\prepareofficescenemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\prepareofficescenemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\preparemainmenuscenemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\preparemainmenuscenemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\preparehospitalscenemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\preparehospitalscenemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\officespritebankmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\officespritebankmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\hospitalspritemaketransparent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\hospitalspritemaketransparent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\hospitallevelbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\hospitallevelbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|c:\\users\\prince\\faceless_urp\\assets\\editor\\buildgamemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24F2D423-514A-BF01-A1F3-2664B9363DDC}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\buildgamemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\typewritereffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\typewritereffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\teapreparation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\teapreparation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\scenetransitioninteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\scenetransitioninteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\scenelightingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\scenelightingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\playerinteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\playerinteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\questareatrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\questareatrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\questmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\questmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\pixelspritelibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\pixelspritelibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\pausemenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\pausemenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\playeranimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\playeranimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officeuihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officeuihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\officesprites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officesprites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officespritebank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officespritebank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\officeplayerlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officeplayerlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officephonesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officephonesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officenomenclatureminigame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officenomenclatureminigame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officenomenclaturedeskinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officenomenclaturedeskinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officelocationbootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officelocationbootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officefinalesequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officefinalesequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officedeskphoneinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officedeskphoneinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\officecomputerinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\officecomputerinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\menusprites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\menusprites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\mirror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\mirror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalscene12choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalscene12choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalwardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalwardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalthoughtinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalthoughtinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\hospitaltherapypathsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitaltherapypathsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalchapter1state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalchapter1state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalbedsitupinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalbedsitupinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalchartfocusinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalchartfocusinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalchartinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalchartinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitaldoctorinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitaldoctorinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitaldoorinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitaldoorinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalfinalesequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalfinalesequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\hospitalinvestigationpathsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\hospitalinvestigationpathsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\sink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\sink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\gamesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\gamescenes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\gamescenes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\gamemenuui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\gamemenuui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\01_scripts\\gameflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\gameflow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\fridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\fridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\bathroomtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\bathroomtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|c:\\users\\prince\\faceless_urp\\assets\\02_sprites\\hospital\\_diploma_extract\\methodical_pdf.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\02_sprites\\hospital\\_diploma_extract\\methodical_pdf.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Prince\\Faceless_URP\\Library\\PackageCache\\com.unity.ugui@1890c14c96ff\\Runtime\\TMP\\TextMeshProUGUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1890c14c96ff\\Runtime\\TMP\\TextMeshProUGUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\UI Manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\01_Scripts\\UI Manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\kitchentrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\kitchentrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\alarmclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\alarmclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\iinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\iinteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|C:\\Users\\Prince\\Faceless_URP\\assets\\01_scripts\\interactableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324279A5-F9C0-39E9-06D6-3F0D09C88544}|Assembly-CSharp.csproj|solutionrelative:assets\\01_scripts\\interactableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Prince\\Faceless_URP\\Library\\PackageCache\\com.unity.render-pipelines.universal@1e87cf1dccb8\\Runtime\\2D\\Light2DManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@1e87cf1dccb8\\Runtime\\2D\\Light2DManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\NewEmptyCSharpScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\01_Scripts\\NewEmptyCSharpScript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SimpleInteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\01_Scripts\\SimpleInteractable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrepareOfficeSceneMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\PrepareOfficeSceneMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\PrepareOfficeSceneMenu.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\PrepareOfficeSceneMenu.cs",
+              "RelativeToolTip": "Assets\\Editor\\PrepareOfficeSceneMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:18:15.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrepareMainMenuSceneMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\PrepareMainMenuSceneMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\PrepareMainMenuSceneMenu.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\PrepareMainMenuSceneMenu.cs",
+              "RelativeToolTip": "Assets\\Editor\\PrepareMainMenuSceneMenu.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:18:11.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PrepareHospitalSceneMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\PrepareHospitalSceneMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\PrepareHospitalSceneMenu.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\PrepareHospitalSceneMenu.cs",
+              "RelativeToolTip": "Assets\\Editor\\PrepareHospitalSceneMenu.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAAAHYAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:17:49.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OfficeSpriteBankMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\OfficeSpriteBankMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\OfficeSpriteBankMenu.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\OfficeSpriteBankMenu.cs",
+              "RelativeToolTip": "Assets\\Editor\\OfficeSpriteBankMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:17:38.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HospitalSpriteMakeTransparent.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\HospitalSpriteMakeTransparent.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\HospitalSpriteMakeTransparent.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\HospitalSpriteMakeTransparent.cs",
+              "RelativeToolTip": "Assets\\Editor\\HospitalSpriteMakeTransparent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:17:10.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HospitalLevelBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\HospitalLevelBuilder.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\HospitalLevelBuilder.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\HospitalLevelBuilder.cs",
+              "RelativeToolTip": "Assets\\Editor\\HospitalLevelBuilder.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAUwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:16:30.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BuildGameMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\BuildGameMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\BuildGameMenu.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\Editor\\BuildGameMenu.cs",
+              "RelativeToolTip": "Assets\\Editor\\BuildGameMenu.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAuwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:16:13.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SceneTransitionInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SceneTransitionInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\SceneTransitionInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SceneTransitionInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\SceneTransitionInteractable.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAAKYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:14:28.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuestAreaTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\QuestAreaTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\QuestAreaTrigger.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\QuestAreaTrigger.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\QuestAreaTrigger.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:14:18.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:22:21.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlayerInteraction.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PlayerInteraction.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\PlayerInteraction.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PlayerInteraction.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\PlayerInteraction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:16:21.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeaPreparation.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\TeaPreparation.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\TeaPreparation.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\TeaPreparation.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\TeaPreparation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:08:16.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TypewriterEffect.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\TypewriterEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\TypewriterEffect.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\TypewriterEffect.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\TypewriterEffect.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T17:53:19.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\UIManager.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\UIManager.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\UIManager.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:24:38.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PixelSpriteLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PixelSpriteLibrary.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\PixelSpriteLibrary.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PixelSpriteLibrary.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\PixelSpriteLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:13:27.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PauseMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PauseMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\PauseMenuController.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PauseMenuController.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\PauseMenuController.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:13:25.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlayerAnimator.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PlayerAnimator.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\PlayerAnimator.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\PlayerAnimator.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\PlayerAnimator.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwBkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T18:58:19.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SceneLightingManager.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SceneLightingManager.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\SceneLightingManager.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SceneLightingManager.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\SceneLightingManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:59:25.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OfficeUiHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeUiHelper.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeUiHelper.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeUiHelper.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeUiHelper.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:13:13.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OfficeSpriteBank.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeSpriteBank.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeSpriteBank.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeSpriteBank.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeSpriteBank.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:12:36.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OfficePhoneSystem.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficePhoneSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficePhoneSystem.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficePhoneSystem.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficePhoneSystem.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:12:08.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuestManager.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\QuestManager.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\QuestManager.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\QuestManager.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\QuestManager.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:07:50.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OfficeNomenclatureMinigame.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeNomenclatureMinigame.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeNomenclatureMinigame.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeNomenclatureMinigame.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeNomenclatureMinigame.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:11:59.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OfficeNomenclatureDeskInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeNomenclatureDeskInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeNomenclatureDeskInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeNomenclatureDeskInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeNomenclatureDeskInteractable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:11:50.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OfficeLocationBootstrap.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeLocationBootstrap.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeLocationBootstrap.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeLocationBootstrap.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeLocationBootstrap.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:11:28.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OfficeSprites.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeSprites.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeSprites.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeSprites.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeSprites.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T20:11:01.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OfficeFinaleSequence.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeFinaleSequence.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeFinaleSequence.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeFinaleSequence.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeFinaleSequence.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:11:24.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OfficePlayerLock.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficePlayerLock.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficePlayerLock.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficePlayerLock.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficePlayerLock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T23:19:02.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OfficeDeskPhoneInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeDeskPhoneInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeDeskPhoneInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeDeskPhoneInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeDeskPhoneInteractable.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:11:17.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OfficeComputerInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeComputerInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\OfficeComputerInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\OfficeComputerInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\OfficeComputerInteractable.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:11:13.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MenuSprites.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\MenuSprites.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\MenuSprites.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\MenuSprites.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\MenuSprites.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:10:46.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HospitalScene12Choice.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalScene12Choice.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalScene12Choice.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalScene12Choice.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalScene12Choice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:10:33.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HospitalWardController.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalWardController.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalWardController.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalWardController.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalWardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:10:21.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "HospitalThoughtInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalThoughtInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalThoughtInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalThoughtInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalThoughtInteractable.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:10:07.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HospitalChapter1State.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalChapter1State.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalChapter1State.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalChapter1State.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalChapter1State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:06:47.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\MainMenuController.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\MainMenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T18:19:31.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HospitalChartFocusInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalChartFocusInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalChartFocusInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalChartFocusInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalChartFocusInteractable.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:07:01.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Mirror.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\Mirror.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Mirror.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\Mirror.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Mirror.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:42:31.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HospitalChartInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalChartInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalChartInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalChartInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalChartInteractable.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:09:26.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "HospitalBedSitUpInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalBedSitUpInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalBedSitUpInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalBedSitUpInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalBedSitUpInteractable.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:06:24.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HospitalTherapyPathSequence.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalTherapyPathSequence.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalTherapyPathSequence.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalTherapyPathSequence.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalTherapyPathSequence.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T20:43:26.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HospitalDoctorInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalDoctorInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalDoctorInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalDoctorInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalDoctorInteractable.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:09:03.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HospitalDoorInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalDoorInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalDoorInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalDoorInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalDoorInteractable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:08:58.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HospitalFinaleSequence.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalFinaleSequence.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalFinaleSequence.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalFinaleSequence.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalFinaleSequence.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:08:52.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "HospitalInvestigationPathSequence.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalInvestigationPathSequence.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\HospitalInvestigationPathSequence.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\HospitalInvestigationPathSequence.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\HospitalInvestigationPathSequence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:08:51.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "GameSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameSettings.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\GameSettings.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameSettings.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\GameSettings.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:06:13.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GameScenes.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameScenes.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\GameScenes.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameScenes.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\GameScenes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:05:41.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GameMenuUi.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameMenuUi.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\GameMenuUi.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameMenuUi.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\GameMenuUi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:05:24.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Sink.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\Sink.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Sink.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\Sink.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Sink.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:34:53.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "GameFlow.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameFlow.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\GameFlow.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameFlow.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\GameFlow.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:04:45.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "methodical_pdf.txt",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\02_Sprites\\Hospital\\_diploma_extract\\methodical_pdf.txt",
+              "RelativeDocumentMoniker": "Assets\\02_Sprites\\Hospital\\_diploma_extract\\methodical_pdf.txt",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\02_Sprites\\Hospital\\_diploma_extract\\methodical_pdf.txt",
+              "RelativeToolTip": "Assets\\02_Sprites\\Hospital\\_diploma_extract\\methodical_pdf.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-15T13:03:48.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "TextMeshProUGUI.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Library\\PackageCache\\com.unity.ugui@1890c14c96ff\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1890c14c96ff\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Library\\PackageCache\\com.unity.ugui@1890c14c96ff\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1890c14c96ff\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T15:44:26.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UI Manager.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\UI Manager.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\UI Manager.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\UI Manager.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\UI Manager.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T17:31:52.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "BathroomTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\BathroomTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\BathroomTrigger.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\BathroomTrigger.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\BathroomTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:14:43.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Fridge.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\Fridge.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\Fridge.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\Fridge.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\Fridge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:35:19.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\GameManager.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:30:34.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "KitchenTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\KitchenTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\KitchenTrigger.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\KitchenTrigger.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\KitchenTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T19:34:54.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AlarmClock.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\AlarmClock.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\AlarmClock.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\AlarmClock.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\AlarmClock.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:23:11.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\IInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\IInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\IInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\IInteractable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:14:55.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "InteractableObject.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\InteractableObject.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\InteractableObject.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\InteractableObject.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\InteractableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:15:29.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SimpleInteractable.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SimpleInteractable.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\SimpleInteractable.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\SimpleInteractable.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\SimpleInteractable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:58:15.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Light2DManager.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Library\\PackageCache\\com.unity.render-pipelines.universal@1e87cf1dccb8\\Runtime\\2D\\Light2DManager.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@1e87cf1dccb8\\Runtime\\2D\\Light2DManager.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Library\\PackageCache\\com.unity.render-pipelines.universal@1e87cf1dccb8\\Runtime\\2D\\Light2DManager.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@1e87cf1dccb8\\Runtime\\2D\\Light2DManager.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAArwDAAAACrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:44:16.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "NewEmptyCSharpScript.cs",
+              "DocumentMoniker": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\NewEmptyCSharpScript.cs",
+              "RelativeDocumentMoniker": "Assets\\01_Scripts\\NewEmptyCSharpScript.cs",
+              "ToolTip": "C:\\Users\\Prince\\Faceless_URP\\Assets\\01_Scripts\\NewEmptyCSharpScript.cs",
+              "RelativeToolTip": "Assets\\01_Scripts\\NewEmptyCSharpScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:21:46.238Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{9a7cebbb-dc5c-4986-bc49-962da46aa506}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

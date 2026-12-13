@@ -1,0 +1,588 @@
+fileFormatVersion: 2
+guid: f4417d41468a02e479ff4a6cd7d9f0a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4884231036284749131
+    second: hospital_sprites_B_ward214_0
+  - first:
+      213: -1133353906425902658
+    second: hospital_sprites_B_ward214_1
+  - first:
+      213: -7690086700191518044
+    second: hospital_sprites_B_ward214_2
+  - first:
+      213: 4376242694917403694
+    second: hospital_sprites_B_ward214_3
+  - first:
+      213: 602202936661498724
+    second: hospital_sprites_B_ward214_4
+  - first:
+      213: 4467823920330210580
+    second: hospital_sprites_B_ward214_5
+  - first:
+      213: 8561363316099568169
+    second: hospital_sprites_B_ward214_6
+  - first:
+      213: -8663640126036689504
+    second: hospital_sprites_B_ward214_7
+  - first:
+      213: -1918992642754137633
+    second: hospital_sprites_B_ward214_8
+  - first:
+      213: -4575718497891540357
+    second: hospital_sprites_B_ward214_9
+  - first:
+      213: -7778051529696339474
+    second: hospital_sprites_B_ward214_10
+  - first:
+      213: -1320306533745215937
+    second: hospital_sprites_B_ward214_11
+  - first:
+      213: -6397561336917603938
+    second: hospital_sprites_B_ward214_12
+  - first:
+      213: -5813475839603763736
+    second: hospital_sprites_B_ward214_13
+  - first:
+      213: 1300365382515137758
+    second: hospital_sprites_B_ward214_14
+  - first:
+      213: 4484495013515360337
+    second: hospital_sprites_B_ward214_15
+  - first:
+      213: 30878410416651134
+    second: hospital_sprites_B_ward214_16
+  - first:
+      213: 4817891917190752477
+    second: hospital_sprites_B_ward214_17
+  - first:
+      213: 24229026750170352
+    second: hospital_sprites_B_ward214_18
+  - first:
+      213: -1683982756734432104
+    second: hospital_sprites_B_ward214_19
+  - first:
+      213: -5703348495055452874
+    second: hospital_sprites_B_ward214_20
+  - first:
+      213: -7607874230602697639
+    second: hospital_sprites_B_ward214_21
+  - first:
+      213: 707772553329338988
+    second: hospital_sprites_B_ward214_22
+  - first:
+      213: 3904923491230316738
+    second: hospital_sprites_B_ward214_23
+  - first:
+      213: -4887577884417258754
+    second: hospital_sprites_B_ward214_24
+  - first:
+      213: 4930607291911933680
+    second: hospital_sprites_B_ward214_25
+  - first:
+      213: -1572351912035796729
+    second: hospital_sprites_B_ward214_26
+  - first:
+      213: -2810258627890737386
+    second: hospital_sprites_B_ward214_27
+  - first:
+      213: 4538426903711190317
+    second: hospital_sprites_B_ward214_28
+  - first:
+      213: -832452170263122156
+    second: hospital_sprites_B_ward214_29
+  - first:
+      213: 8272690434898424133
+    second: hospital_sprites_B_ward214_30
+  - first:
+      213: -2475994554838490664
+    second: hospital_sprites_B_ward214_31
+  - first:
+      213: 8973149196064954471
+    second: hospital_sprites_B_ward214_32
+  - first:
+      213: -4962874088380706961
+    second: hospital_sprites_B_ward214_33
+  - first:
+      213: -6171770547301871306
+    second: hospital_sprites_B_ward214_34
+  - first:
+      213: -8461459106370764309
+    second: hospital_sprites_B_ward214_35
+  - first:
+      213: 7656978502813817733
+    second: hospital_sprites_B_ward214_36
+  - first:
+      213: 4576089750816364855
+    second: hospital_sprites_B_ward214_37
+  - first:
+      213: 1108051789852075985
+    second: hospital_sprites_B_ward214_38
+  - first:
+      213: -6780822432897689739
+    second: hospital_sprites_B_ward214_39
+  - first:
+      213: 1842892191856904774
+    second: hospital_sprites_B_ward214_40
+  - first:
+      213: 5907675363651490226
+    second: hospital_sprites_B_ward214_41
+  - first:
+      213: 5313435557160957710
+    second: hospital_sprites_B_ward214_42
+  - first:
+      213: -8622986689851524012
+    second: hospital_sprites_B_ward214_43
+  - first:
+      213: -511742479912394406
+    second: hospital_sprites_B_ward214_44
+  - first:
+      213: -5732267488107532164
+    second: hospital_sprites_B_ward214_45
+  - first:
+      213: 1303149587294779936
+    second: hospital_sprites_B_ward214_46
+  - first:
+      213: 458308475458611023
+    second: hospital_sprites_B_ward214_47
+  - first:
+      213: 1580529689675540235
+    second: hospital_sprites_B_ward214_48
+  - first:
+      213: -7357521995365424353
+    second: hospital_sprites_B_ward214_49
+  - first:
+      213: 7810373237438844150
+    second: hospital_sprites_B_ward214_50
+  - first:
+      213: 7149510398951895865
+    second: hospital_sprites_B_ward214_51
+  - first:
+      213: 1161756282855197257
+    second: hospital_sprites_B_ward214_52
+  - first:
+      213: 3248413069856271260
+    second: hospital_sprites_B_ward214_53
+  - first:
+      213: 7253814089376617013
+    second: hospital_sprites_B_ward214_54
+  - first:
+      213: -8553449604932509201
+    second: hospital_sprites_B_ward214_55
+  - first:
+      213: -2092917141250890927
+    second: hospital_sprites_B_ward214_56
+  - first:
+      213: -5535982885664681057
+    second: hospital_sprites_B_ward214_57
+  - first:
+      213: -1415512932002975435
+    second: hospital_sprites_B_ward214_58
+  - first:
+      213: -7231589046850341602
+    second: hospital_sprites_B_ward214_59
+  - first:
+      213: 6257404096591582167
+    second: hospital_sprites_B_ward214_60
+  - first:
+      213: 4862586139609142443
+    second: hospital_sprites_B_ward214_61
+  - first:
+      213: 2931839876216392111
+    second: hospital_sprites_B_ward214_62
+  - first:
+      213: 7483965327465493610
+    second: hospital_sprites_B_ward214_63
+  - first:
+      213: 2366366496035409277
+    second: hospital_sprites_B_ward214_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bed_hospital_main
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 549
+        width: 212
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954f31d02b66b6690800000000000000
+      internalID: -7607874230602697639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bed_hospital_empty
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 548
+        width: 211
+        height: 329
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a67f6236382d900800000000000000
+      internalID: 707772553329338988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nightstand
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 566
+        width: 209
+        height: 266
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c87cd1e933113630800000000000000
+      internalID: 3904923491230316738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paper_bracelet_card
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 636
+        width: 256
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa01434fc5db2cb0800000000000000
+      internalID: -4887577884417258754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: window_frame
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 200
+        width: 253
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57712227ceda5e1a0800000000000000
+      internalID: -6780822432897689739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: door_hospital
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 169
+        width: 208
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ac8f63fa4439910800000000000000
+      internalID: 1842892191856904774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pillow
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 204
+        width: 246
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b116ca61774cf150800000000000000
+      internalID: 5907675363651490226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chair
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 193
+        width: 170
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e073289cc7d1db940800000000000000
+      internalID: 5313435557160957710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hospital_sprites_B_ward214_48
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 123
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07a116f06b2fe510800000000000000
+      internalID: 1580529689675540235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8e4368f24c4cafc4db6d2944d13c23cc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bed_hospital_empty: 707772553329338988
+      bed_hospital_main: -7607874230602697639
+      chair: 5313435557160957710
+      door_hospital: 1842892191856904774
+      hospital_sprites_B_ward214_0: -4884231036284749131
+      hospital_sprites_B_ward214_1: -1133353906425902658
+      hospital_sprites_B_ward214_10: -7778051529696339474
+      hospital_sprites_B_ward214_11: -1320306533745215937
+      hospital_sprites_B_ward214_12: -6397561336917603938
+      hospital_sprites_B_ward214_13: -5813475839603763736
+      hospital_sprites_B_ward214_14: 1300365382515137758
+      hospital_sprites_B_ward214_15: 4484495013515360337
+      hospital_sprites_B_ward214_16: 30878410416651134
+      hospital_sprites_B_ward214_17: 4817891917190752477
+      hospital_sprites_B_ward214_18: 24229026750170352
+      hospital_sprites_B_ward214_19: -1683982756734432104
+      hospital_sprites_B_ward214_2: -7690086700191518044
+      hospital_sprites_B_ward214_20: -5703348495055452874
+      hospital_sprites_B_ward214_25: 4930607291911933680
+      hospital_sprites_B_ward214_26: -1572351912035796729
+      hospital_sprites_B_ward214_27: -2810258627890737386
+      hospital_sprites_B_ward214_28: 4538426903711190317
+      hospital_sprites_B_ward214_29: -832452170263122156
+      hospital_sprites_B_ward214_3: 4376242694917403694
+      hospital_sprites_B_ward214_30: 8272690434898424133
+      hospital_sprites_B_ward214_31: -2475994554838490664
+      hospital_sprites_B_ward214_32: 8973149196064954471
+      hospital_sprites_B_ward214_33: -4962874088380706961
+      hospital_sprites_B_ward214_34: -6171770547301871306
+      hospital_sprites_B_ward214_35: -8461459106370764309
+      hospital_sprites_B_ward214_36: 7656978502813817733
+      hospital_sprites_B_ward214_37: 4576089750816364855
+      hospital_sprites_B_ward214_38: 1108051789852075985
+      hospital_sprites_B_ward214_4: 602202936661498724
+      hospital_sprites_B_ward214_43: -8622986689851524012
+      hospital_sprites_B_ward214_44: -511742479912394406
+      hospital_sprites_B_ward214_45: -5732267488107532164
+      hospital_sprites_B_ward214_46: 1303149587294779936
+      hospital_sprites_B_ward214_47: 458308475458611023
+      hospital_sprites_B_ward214_48: 1580529689675540235
+      hospital_sprites_B_ward214_49: -7357521995365424353
+      hospital_sprites_B_ward214_5: 4467823920330210580
+      hospital_sprites_B_ward214_50: 7810373237438844150
+      hospital_sprites_B_ward214_51: 7149510398951895865
+      hospital_sprites_B_ward214_52: 1161756282855197257
+      hospital_sprites_B_ward214_53: 3248413069856271260
+      hospital_sprites_B_ward214_54: 7253814089376617013
+      hospital_sprites_B_ward214_55: -8553449604932509201
+      hospital_sprites_B_ward214_56: -2092917141250890927
+      hospital_sprites_B_ward214_57: -5535982885664681057
+      hospital_sprites_B_ward214_58: -1415512932002975435
+      hospital_sprites_B_ward214_59: -7231589046850341602
+      hospital_sprites_B_ward214_6: 8561363316099568169
+      hospital_sprites_B_ward214_60: 6257404096591582167
+      hospital_sprites_B_ward214_61: 4862586139609142443
+      hospital_sprites_B_ward214_62: 2931839876216392111
+      hospital_sprites_B_ward214_63: 7483965327465493610
+      hospital_sprites_B_ward214_64: 2366366496035409277
+      hospital_sprites_B_ward214_7: -8663640126036689504
+      hospital_sprites_B_ward214_8: -1918992642754137633
+      hospital_sprites_B_ward214_9: -4575718497891540357
+      nightstand: 3904923491230316738
+      paper_bracelet_card: -4887577884417258754
+      pillow: 5907675363651490226
+      window_frame: -6780822432897689739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
